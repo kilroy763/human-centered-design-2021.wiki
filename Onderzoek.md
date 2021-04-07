@@ -10,32 +10,37 @@ Een semantisch correct formulier ziet er als volgt uit:
     <caption>Things to eat</caption>
     <thead>
         <tr>
-            <th scope="col">Product</th>
-            <th scope="col">Price</th>
-            <th scope="col">Vegan</th>
+            <th>Product</th>
+            <th>Price</th>
+            <th>Vegan</th>
         </tr>
     </thead>
     <tbody>
         <tr>
-            <th scope="row" class="th-inner">Peach</th>
+            <th>Peach</th>
             <td>1.99 €</td>
             <td>yes</td>
         </tr>
         <tr>
-            <th scope="row" class="th-inner">Cucumber</th>
+            <th>Cucumber</th>
             <td>0.99 €</td>
             <td>yes</td>
         </tr>
         <tr>
-            <th scope="row" class="th-inner">Cheeseburger</th>
+            <th>Cheeseburger</th>
             <td>7.99 €</td>
             <td>no</td>
         </tr>
         <tr>
-            <th scope="row" class="th-inner">Eggplant</th>
+            <th>Eggplant</th>
             <td>1.35 €</td>
             <td>yes</td>
         </tr>
     </tbody>
 </table>
 ```
+
+De <caption> tag is belangrijk voor de screenreaders. Hierdoor zegt een screenreader het volgende: "Things to eat 3 columns, 5 rows".
+Verders is het belangrijk om je tabel netjes op te delen in een <thead>, <tbody> en eventueel <tfoot>
+
+_Tables - Accessibility Introduction. (z.d.). A11y-101. https://a11y-101.com/development/tables_
