@@ -40,7 +40,7 @@ Een semantisch correct formulier ziet er als volgt uit:
 </table>
 ```
 
-De <caption> tag is belangrijk voor de screenreaders. Hierdoor zegt een screenreader het volgende: "Things to eat 3 columns, 5 rows".
-Verders is het belangrijk om je tabel netjes op te delen in een <thead>, <tbody> en eventueel <tfoot>
+De ``<caption>`` tag is belangrijk voor de screenreaders. Hierdoor zegt een screenreader het volgende: "Things to eat 3 columns, 5 rows".
+Verders is het belangrijk om je tabel netjes op te delen in een ``<thead>``, ``<tbody>`` en eventueel ``<tfoot>``.
 
 _Tables - Accessibility Introduction. (z.d.). A11y-101. https://a11y-101.com/development/tables_
