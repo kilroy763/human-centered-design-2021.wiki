@@ -5,11 +5,11 @@ Nu door het corona virus is het handig om te weten hoe je op afstand een test ka
 Hiervoor is een handig stappenplan
 
 ## Kies via welke tool je gaat communiceren
-Zoom
-GoToMeeting
-Join.me
-Skype
-Lookback.io
+* Zoom
+* GoToMeeting
+* Join.me
+* Skype
+* Lookback.io
 
 ## Plan hoe je alles gaat vastleggen
 Geef geen lijst aan de deelnemer maar geef steeds losse taken. Hierdoor kan de deelnemer niet al vooruit denken.
@@ -30,7 +30,10 @@ Maak voor de deelnemer een scenario en pas daar taken aan toe die hij of zij moe
 *task* Zoek op de website het recept voor pannenkoeken.
 
 * Vragen over de ervaring.
-Dit zijn de laatste vragen. Hier rond je het onderzoek in af. Vraag bijvoorbeeld hoe de ervaring was, wat vond je goed en wat minder goed of vraag hoe de deelnemer de website zal omschrijven. 
+Dit zijn de laatste vragen. Hier rond je het onderzoek in af. Vraag bijvoorbeeld hoe de ervaring was, wat vond je goed en wat minder goed of vraag hoe de deelnemer de website zal omschrijven.  
+
+Gorski, G. (2021, 18 januari). How to run a remote usability testing - UX Collective. Medium. https://uxdesign.cc/how-to-run-a-remote-usability-testing-4350c7786f20  
+Moran, K., & Pernice, K. (z.d.). Remote Moderated Usability Tests: How to Do Them. Nielsen Norman Group. Geraadpleegd op 26 april 2020, van https://www.nngroup.com/articles/moderated-remote-usability-test/
 
 # Hoe maak je een semantisch correct formulier in HTML
 Een semantisch correct formulier is belangrijk voor het gebruik van screen readers. 
