@@ -76,5 +76,7 @@ Een semantisch correct formulier ziet er als volgt uit:
 De ``<caption>`` tag is belangrijk voor de screenreaders. Hierdoor zegt een screenreader het volgende: "Things to eat 3 columns, 5 rows".
 Verders is het belangrijk om je tabel netjes op te delen in een ``<thead>``, ``<tbody>`` en eventueel ``<tfoot>``.
 
+Een grafiek dat via een image in html is geplaatst kan je het best toelichten met de alt text. Hierdoor kan een screenreader alsnog toelichten wat er staat. Dit vraagt alleen wel om een uitgebreide toelichting van de afbeelding.
+
 _Tables - Accessibility Introduction. (z.d.). A11y-101. https://a11y-101.com/development/tables_
 _How screen readers navigate data tables - Tink - Léonie Watson. (2020, 28 september). Tink - Léonie Watson - On Technology, Food & Life in the Digital Age. https://tink.uk/how-screen-readers-navigate-data-tables/_
