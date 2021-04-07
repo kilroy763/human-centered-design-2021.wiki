@@ -32,8 +32,8 @@ Maak voor de deelnemer een scenario en pas daar taken aan toe die hij of zij moe
 * Vragen over de ervaring.
 Dit zijn de laatste vragen. Hier rond je het onderzoek in af. Vraag bijvoorbeeld hoe de ervaring was, wat vond je goed en wat minder goed of vraag hoe de deelnemer de website zal omschrijven.  
 
-Gorski, G. (2021, 18 januari). How to run a remote usability testing - UX Collective. Medium. https://uxdesign.cc/how-to-run-a-remote-usability-testing-4350c7786f20  
-Moran, K., & Pernice, K. (z.d.). Remote Moderated Usability Tests: How to Do Them. Nielsen Norman Group. Geraadpleegd op 26 april 2020, van https://www.nngroup.com/articles/moderated-remote-usability-test/
+_Gorski, G. (2021, 18 januari). How to run a remote usability testing - UX Collective. Medium. https://uxdesign.cc/how-to-run-a-remote-usability-testing-4350c7786f20  _
+_Moran, K., & Pernice, K. (z.d.). Remote Moderated Usability Tests: How to Do Them. Nielsen Norman Group. Geraadpleegd op 26 april 2020, van https://www.nngroup.com/articles/moderated-remote-usability-test/_
 
 # Hoe maak je een semantisch correct formulier in HTML
 Een semantisch correct formulier is belangrijk voor het gebruik van screen readers. 
@@ -77,3 +77,4 @@ De ``<caption>`` tag is belangrijk voor de screenreaders. Hierdoor zegt een scre
 Verders is het belangrijk om je tabel netjes op te delen in een ``<thead>``, ``<tbody>`` en eventueel ``<tfoot>``.
 
 _Tables - Accessibility Introduction. (z.d.). A11y-101. https://a11y-101.com/development/tables_
+_How screen readers navigate data tables - Tink - Léonie Watson. (2020, 28 september). Tink - Léonie Watson - On Technology, Food & Life in the Digital Age. https://tink.uk/how-screen-readers-navigate-data-tables/_
