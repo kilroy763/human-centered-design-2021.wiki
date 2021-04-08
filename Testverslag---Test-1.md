@@ -7,4 +7,12 @@ Ik heb vandaag best veel geleerd, niet alleen over Roger maar ook over het web. 
 ## Wat ga je volgende week doen
 Voor volgende week heb ik al iets in mijn hoofd voor wat ik wil uitwerken. Thijs zei na het gesprek dat je totaal out of the box moet denken, ook zei hij dat hij vorig jaar bijvoorbeeld de belangrijke content op de randen van de pagina plaatste omdat Roger dit wel nog een beetje kan zien. Hierdoor heb ik als idee om de website in stukken op te hakken. Zo wil ik de index pagina alleen laten bestaan uit een navigatie. Waarbij je de randen hebt als knoppen. Hierdoor kan Roger hopelijk nog wel een beetje zien wat hij doet. Vanuit de navigatie wil ik de website doorlinken naar sub pagina's. Bijvoorbeeld het weer omdat hij fan is van hardlopen en het nieuws omdat dit interessant kan zijn en samenhangt met de opdracht, namenlijk: het laten zien van data aan Roger.
 
+## Waar moet ik aan denken
+Ik moet met de volgende punten rekening houden voor Roger.
+* Zwarte achtergrond, dit is fijn voor zijn ogen.
+* Grote font size.
+* Content in de hoeken van het scherm.
+* Moet compatible zijn met een screenreader.
+* Moet data / tabellen bevatten.
+
 
