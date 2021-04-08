@@ -15,4 +15,6 @@ Ik moet met de volgende punten rekening houden voor Roger.
 * Moet compatible zijn met een screenreader.
 * Moet data / tabellen bevatten.
 
+## Belangrijkste inzicht/aanknopingspunt is vanuit de eerste test.
+Ik moet donkere kleuren gebruiken, de randen van de site vullen met content en focusen op een screenreader.
 
