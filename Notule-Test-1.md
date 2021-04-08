@@ -1,3 +1,4 @@
+# Vragen
 ## Hoeveel kun je nu nog zien?
 Roger is 54 jaar en tien jaar geleden slechtziend geworden. Netvliesprobleem (iets ‘fout’ in een gen). Achter de ogen (macula). Daarvoor altijd kunnen zien. Kegeltjes sterven af (progressieve oogziekte). Rechteroog was 20% (toen ontdekte) en links 90/100%. Restvisus (niet blind). Niet alleen slecht zicht, maar ook erg vermoeiend. Wit scherm is bijvoorbeeld bijna niet te doen.Omgeving afhankelijk. Het verschilt erg (per jaar). Lezen, auto, mailtjes etc. moet allemaal met spraak (idee om iets met spraak te doen in de app?). Slechtziendheid verschilt heel erg per persoon.
 
@@ -62,4 +63,40 @@ Hij heeft ook een braillelezer, maar is er niet echt heel goed mee. Hij kan nog 
 
 ## Hoeveel tijd hebben wij wekelijks om te testen/dit gesprek?
 10:00 - 12:00 (1,5 uur de tijd)
+
+
+
+***
+
+# Testen
+Notulen testen
+Even wat uitkomsten. Puur wat aantekeningen. Kan later wel wat beter uitgewerkt worden.
+
+Het testen was erg moeilijk. Knoppen moeten dus groot zijn.
+
+Schermdelen zelf was al een drama, omdat alles super klein is.
+
+Het moet echt een dark mode zijn. Hij kan dus wel zijn muis gebruiken, maar met moeite. Het hoeft niet heel toegankelijk te zijn voor toetsenborden, want hij kan dus gewoon zijn muis gebruiken. Wel moeten de knoppen groot zijn en donker.
+
+Een uitklapbaar menu (met spatie etc.) hoeft dus niet. Want hij kan gewoon hoveren. Met tab is hij ook wel bekend, dus zo kun je ook iets meer toegankelijk maken. Maar het is niet zo dat hij alleen maar tab gebruikt. Virtuele cursor. 
+→ Liever met screen reader alleen en zonder muis (gaf Roger aan)
+
+Dark mode werkt heel goed. Probeer de teksten groot te doen. Wellicht een idee om niet te veel getallen bij elkaar neer te zetten. 
+
+Beetje afkijken bij vorig jaar. Even in de repo kijken wie er bij Roger zaten en dan even in hun repo kijken. Werkt ook wel lekker. 
+
+Inhoud van tabel wordt niet gelezen. Hij springt van de ene naar de andere. Met z’n muis kan hij er wel naartoe. Wellicht een idee om rekening te houden met die virtuele cursor. Hij werkt schijnbaar heel erg met een combinatie van verschillende dingen (screenreader, virtuele cursor & zicht).
+
+Snelle aanname (volgende keer testen): Grote tabel met veel contrast en borders. Volgende keer hier erg rekening mee houden. Door het testen hebben we nu wel een beeld van wat hij kan en wat niet.
+
+Bij table 2 wordt de hele table overgeslagen. Moet wel muis gebruiken, maar wil eigenlijk niet.
+
+Er gaat iets niet goed met de tab functie bij het eerste menu. Er klapt niets open en hij gaat de items ook niet langs. Zou ook kunnen liggen aan het feit dat Roger nu alleen Chrome deelt en niet zijn hele scherm.
+
+Het andere menu werkt ook, wij zien alleen niet waar de focus bij Roger op staat, waardoor het lastig te zien en dus te testen is. Enter opent het menu item wel, maar esc sluit het niet af. Het kan komen door het programma (Supernova) en de virtuele muis die daarbij hoort.
+
+Maken/bewerken/interactie => computer
+Passief/bekijken/lezen => telefoon
+
+Supernova
 
