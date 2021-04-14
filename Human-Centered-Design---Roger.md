@@ -11,4 +11,4 @@ Na het gesprek van Donderdagochtend hebben we nog even gesproken met Thijs als r
 ## Week 2 
 Ik heb in de tweede week een begin gemaakt naar het eerste concept voor Roger. Roger doet aan hardlopen en hierom wil ik hiervoor een website maken die laat zien hoeveel graden het is. Ook wil ik in de applicatie het nieuws verwerken. Uit de eerste meeting met Roger kwam naar boven dat hij wel nog vormen kan zien en nog wel wat zicht heeft. Hierom wil ik hiervan gebruik maken. Ik heb ervoor gekozen om de index pagina te laten bestaan uit alleen een navigatie. De navigatie heb ik op de linker en rechter kant van de pagina geplaatst. Hierbij hoop ik dat Roger ze toch nog een beetje kan zien en anders pakt de screenreader dat op. Links is de optie voor weer en rechts voor nieuws. Als je naar weer gaat krijg je een nieuwe pagina die bestaat uit een terug knop en het weer voor de week. Hierbij kan Roger horen hoeveel graden het wordt en weten wanneer hij kan hardlopen.
 
-[Zie hier het onderzoek voor de website]()
+[Zie hier het onderzoek voor de website](https://github.com/kilroy763/human-centered-design-2021/wiki/Ontwerp-keuzes)
