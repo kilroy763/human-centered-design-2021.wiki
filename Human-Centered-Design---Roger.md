@@ -17,4 +17,6 @@ Ik heb in de tweede week een begin gemaakt naar het eerste concept voor Roger. R
 ### Schets voor telefoon
 ![Schets voor de telefoon](https://github.com/kilroy763/human-centered-design-2021/blob/master/img/iPhone%20XR,%20XS%20Max,%2011%20%E2%80%93%201.jpg?raw=true)
 
-[Zie hier het onderzoek voor de website](https://github.com/kilroy763/human-centered-design-2021/wiki/Ontwerp-keuzes)
+
+[Zie hier het onderzoek voor het prototype](https://github.com/kilroy763/human-centered-design-2021/wiki/Ontwerp-keuzes)
+[Zie hier het gemaakte prototype](https://github.com/kilroy763/human-centered-design-2021/wiki/Prototype---1)
