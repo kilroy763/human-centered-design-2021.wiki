@@ -24,3 +24,5 @@ Na de test heb ik mijn testverslag gemaakt en mijn prototype gemaakt zodat die p
 [Zie hier het onderzoek voor het prototype](https://github.com/kilroy763/human-centered-design-2021/wiki/Ontwerp-keuzes)  
 [Zie hier het gemaakte prototype](https://github.com/kilroy763/human-centered-design-2021/wiki/Prototype---1)  
 [Zie hier mijn 2e testverslag](https://github.com/kilroy763/human-centered-design-2021/wiki/Testverslag---Test-2)
+
+## Week 3
