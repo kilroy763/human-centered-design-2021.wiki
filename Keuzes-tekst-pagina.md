@@ -3,3 +3,6 @@ Voor de tekst pagina heb ik eerst een design gemaakt in Adobe XD. Dit was een ee
 ![Web 1920 – 2](https://user-images.githubusercontent.com/58260542/115547636-c8ad3f00-a2a6-11eb-9e07-db8687af0854.png)
 
 Vanuit dit design heb ik gekeken naar hoe ik dit nog beter kan maken. Zo heb ik ervoor gekozen om niet alleen de tekst duur aan te geven maar ook de alinea hoeveelheid. Hierdoor weet Roger uit hoeveel alinea´s de tekst bestaat en dat wordt ook in de tekst vernoemd bij welke alinea hij is. Dit wordt opgepakt door de screenreader als losse kopjes omdat ik er een `<br>` omheen heb geplaatst. Hierdoor kan je met de pijltjestoetsen snel door de alinea's heen navigeren. Verders heb ik ervoor gekozen om de tekst achtergrond niet standaard blauw te maken maar een gradient. Hierdoor is het duidelijker te zien wanneer de tekst bijna afgelopen is. Tot slot heb ik achter de legenda met `<span>` een stukje tekst geplaatst. Hierin wordt toegelicht wat de kleuren betekenen. 
+
+### Ontwerp voor de test
+![test](https://user-images.githubusercontent.com/58260542/115548703-0fe7ff80-a2a8-11eb-8e96-b0ff260872e3.png)
