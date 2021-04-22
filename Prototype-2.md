@@ -11,4 +11,4 @@ Voor de tweede persoonlijke test met Roger heb ik een extensie gemaakt op mijn b
 ## Artikel pagina
 ![Artikel pagina](https://user-images.githubusercontent.com/58260542/115548703-0fe7ff80-a2a8-11eb-8e96-b0ff260872e3.png)
 
-Mijn ontwerp keuzes zijn  [hier te lezen](https://github.com/kilroy763/human-centered-design-2021/wiki/Ontwerp-keuzes)
+Mijn ontwerp keuzes zijn  [hier te lezen](https://github.com/kilroy763/human-centered-design-2021/wiki/Keuzes-tekst-pagina)
