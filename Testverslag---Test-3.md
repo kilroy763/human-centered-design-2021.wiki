@@ -20,7 +20,7 @@ Roger moest eerst even zijn screen reader aan zetten, hierna hoorde hij een uitl
 Roger was erg tevreden over de artikel. Hij vondt het erg duidelijk met de kleur verloop op de achtergrond om zo te zien hoe lang een artikel nog duurt. Dit vond hij ook origineel gevonden. De legenda rechts complimenteert hier ook goed aan. 
 
 ## Conclusie
-Mijn test is geslaagd. Ik vond het fijn om te horen dat mijn bevindingen correct bleken. Hij was erg te spreken over het artikel, ik denk dat dit ook erg nuttig kan zijn voor hem. 
+Mijn test is geslaagd. Ik vond het fijn om te horen dat mijn bevindingen correct bleken. Hij was erg te spreken over het artikel, ik denk dat dit ook erg nuttig kan zijn voor hem. Ik ga voor de volgende keer wel nog een nonsense element toevoegen aan het concept. 
 
 ## Extra bevindingen
 * Roger wilt overstappen naar een andere screenreader (FusionJaws)
