@@ -20,11 +20,11 @@ Ik heb in de tweede week een begin gemaakt naar het eerste concept voor Roger. R
 Na de test heb ik mijn testverslag gemaakt en mijn prototype gemaakt zodat die perfect is voor 250% zoom. Hierdoor kan Roger hem normaal zien. Verders moet ik nog over een concept nadenken en besluiten welke richting ik op ga. De styles en indeling staat wel vast.
 
 
-[Zie hier het gemaakte prototype](https://github.com/kilroy763/human-centered-design-2021/wiki/Prototype---1)  
+[Zie hier het gemaakte prototype (1e)](https://github.com/kilroy763/human-centered-design-2021/wiki/Prototype---1)  
 [Zie hier mijn 2e testverslag](https://github.com/kilroy763/human-centered-design-2021/wiki/Testverslag---Test-2)
 
 ## Week 3
 In het begin van de week had ik nogal wat moeite met opgang komen. Ik zat vooral in de knoop met het concept voor Roger. Na te praten met Thijs kwam ik erachter dat het concept helemaal niet uit maakt, het gaat juist om de user experience voor Roger. Die moet persoonlijk zijn, het concept zelf maakt niet uit. Hierom heb ik gekozen om een aspect van vorige week te pakken waar Roger over begon. Zo zei Roger dat hij nooit weet hoelang een artikel duurt om te lezen. Hierom wil ik een design maken die dit aantoont, waardoor die weet hoelang een artikel nog duurt om te lezen.
 
-[Zie hier de keuzes voor de tekst pagina](https://github.com/kilroy763/human-centered-design-2021/wiki/Keuzes-tekst-pagina)  
+[Zie hier mijn gemaakte prototype (2e)](https://github.com/kilroy763/human-centered-design-2021/wiki/Prototype-2)  
 [Zie hier mijn 3e testverslag](https://github.com/kilroy763/human-centered-design-2021/wiki/Testverslag---Test-3)
