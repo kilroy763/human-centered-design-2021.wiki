@@ -27,3 +27,4 @@ Na de test heb ik mijn testverslag gemaakt en mijn prototype gemaakt zodat die p
 In het begin van de week had ik nogal wat moeite met opgang komen. Ik zat vooral in de knoop met het concept voor Roger. Na te praten met Thijs kwam ik erachter dat het concept helemaal niet uit maakt, het gaat juist om de user experience voor Roger. Die moet persoonlijk zijn, het concept zelf maakt niet uit. Hierom heb ik gekozen om een aspect van vorige week te pakken waar Roger over begon. Zo zei Roger dat hij nooit weet hoelang een artikel duurt om te lezen. Hierom wil ik een design maken die dit aantoont, waardoor die weet hoelang een artikel nog duurt om te lezen.
 
 [Zie hier de keuzes voor de tekst pagina](https://github.com/kilroy763/human-centered-design-2021/wiki/Keuzes-tekst-pagina)  
+[Zie hier mijn 3e testverslag](https://github.com/kilroy763/human-centered-design-2021/wiki/Testverslag---Test-3)
