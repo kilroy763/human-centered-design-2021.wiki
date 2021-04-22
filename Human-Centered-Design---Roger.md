@@ -33,3 +33,6 @@ Na de test was ik best positief over mijn gemaakte prototype. Roger was er erg t
 
 
 [Zie hier mijn 3e testverslag](https://github.com/kilroy763/human-centered-design-2021/wiki/Testverslag---Test-3)
+
+## Conclusie
+Ik vind dat alles erg goed gelopen is. Het was zorgwekkend te zien hoe het web te beleven was voor Roger. Hierbij kwam je erachter dat alles nog niet perfect is. Ik vond het zelf erg interessant om voor Roger exclusief een ontwerp te maken. Hierdoor kon ik alle aspecten die je normaal zou uitvoeren uit het raam gooien en mij alleen richten op Roger. Ik heb geprobeerd om meerdere aspecten voor Roger uit te werken zodat hij zoveel mogelijk positieve dingen terugkrijgt. Zo heb ik een duidelijke tabel voor zijn screenreader gemaakt, een goede navigatie en een overzichtelijk artikel.  
