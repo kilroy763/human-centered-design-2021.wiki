@@ -7,7 +7,7 @@ Op 22 april om 10:30 hebben we opnieuw getest met Roger. Hiervoor had ik het pro
 * is dit duidelijk om een artikel te lezen?
 
 De vragen had ik stap voor stap voorgelegd aan Roger. Hier had hij het volgende op geantwoord.
-**Kun je naar het weer navigeren en vervolgens mij vertellen op welke dat het 6 graden is? **
+**Kun je naar het weer navigeren en vervolgens mij vertellen op welke dat het 6 graden is?**
 Hierbij wilde ik verifieren of de test van vorige week nog goed werkte. Nadat ik de vraag stelde bleef het even stil. Roger moest zich even concentreren op de tabel en luisteren naar de screenreader. Na wat seconde gaf hij direct aan dat het donderdag 6 graden was. Dit klopt, test geslaagd!
 
 
