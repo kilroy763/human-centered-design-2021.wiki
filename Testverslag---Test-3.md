@@ -6,18 +6,17 @@ Op 22 april om 10:30 hebben we opnieuw getest met Roger. Hiervoor had ik het pro
 * Snap je de uitleg die gegeven wordt?
 * is dit duidelijk om een artikel te lezen?
 
-De vragen had ik stap voor stap voorgelegd aan Roger. Hier had hij het volgende op geantwoord.
+De vragen had ik stap voor stap voorgelegd aan Roger. Hier had hij het volgende op geantwoord.  
 **Kun je naar het weer navigeren en vervolgens mij vertellen op welke dat het 6 graden is?**
-Hierbij wilde ik verifieren of de test van vorige week nog goed werkte. Nadat ik de vraag stelde bleef het even stil. Roger moest zich even concentreren op de tabel en luisteren naar de screenreader. Na wat seconde gaf hij direct aan dat het donderdag 6 graden was. Dit klopt, test geslaagd!
+Hierbij wilde ik verifieren of de test van vorige week nog goed werkte. Nadat ik de vraag stelde bleef het even stil. Roger moest zich even concentreren op de tabel en luisteren naar de screenreader. Na wat seconde gaf hij direct aan dat het donderdag 6 graden was. Dit klopt, test geslaagd!  
 
 
-** Kun je navigeren naar de tekst **
-Dit ging op zich wel goed, wel merkte ik dat hij in plaats van de grote rode terug knop de back button van chrome gebruikte. Ik laat de terug knop er wel bewust in omdat dit nodig is voor de screenreader.
-
-** Snap je de uitleg die gegeven wordt? **
+**Kun je navigeren naar de tekst**
+Dit ging op zich wel goed, wel merkte ik dat hij in plaats van de grote rode terug knop de back button van chrome gebruikte. Ik laat de terug knop er wel bewust in omdat dit nodig is voor de screenreader.  
+**Snap je de uitleg die gegeven wordt?**
 Roger moest eerst even zijn screen reader aan zetten, hierna hoorde hij een uitleg betreft de legenda die rechts van de pagina te zien is. Hij vondt dit erg duidelijk.
 
-** is dit duidelijk om een artikel te lezen?**
+**is dit duidelijk om een artikel te lezen?**  
 Roger was erg tevreden over de artikel. Hij vondt het erg duidelijk met de kleur verloop op de achtergrond om zo te zien hoe lang een artikel nog duurt. Dit vond hij ook origineel gevonden. De legenda rechts complimenteert hier ook goed aan. 
 
 ## Conclusie
