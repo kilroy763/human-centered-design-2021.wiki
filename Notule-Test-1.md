@@ -70,7 +70,7 @@ Hij heeft ook een braillelezer, maar is er niet echt heel goed mee. Hij kan nog 
 
 # Testen
 Notulen testen
-Even wat uitkomsten. Puur wat aantekeningen. Kan later wel wat beter uitgewerkt worden.
+
 
 Het testen was erg moeilijk. Knoppen moeten dus groot zijn.
 
