@@ -20,7 +20,6 @@ Ik heb in de tweede week een begin gemaakt naar het eerste concept voor Roger. R
 Na de test heb ik mijn testverslag gemaakt en mijn prototype gemaakt zodat die perfect is voor 250% zoom. Hierdoor kan Roger hem normaal zien. Verders moet ik nog over een concept nadenken en besluiten welke richting ik op ga. De styles en indeling staat wel vast.
 
 
-[Zie hier het onderzoek voor het prototype](https://github.com/kilroy763/human-centered-design-2021/wiki/Ontwerp-keuzes)  
 [Zie hier het gemaakte prototype](https://github.com/kilroy763/human-centered-design-2021/wiki/Prototype---1)  
 [Zie hier mijn 2e testverslag](https://github.com/kilroy763/human-centered-design-2021/wiki/Testverslag---Test-2)
 
