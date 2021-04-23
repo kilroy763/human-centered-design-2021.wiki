@@ -58,7 +58,7 @@ De oplossing die gemaakt wordt is voor Roger. Hierom moet er aan hem voor inzich
 
 <details>
   <summary>Add Nonsense</summary>
-Denk buiten de box, verzien iets origineels en voeg wat raars toe. Hierdoor krijg je vaak de beste ideeen. Dit kan ook ter oplossing zijn voor Roger. Dit was erg lastig toe te passen bij Roger omdat hij een vrij serieuze man is. Hierom heb ik een klein simpel iets toegepast wat misschien wel grappig kan zijn, namenlijk...
+Denk buiten de box, verzien iets origineels en voeg wat raars toe. Hierdoor krijg je vaak de beste ideeen. Dit kan ook ter oplossing zijn voor Roger. Dit was erg lastig toe te passen bij Roger omdat hij een vrij serieuze man is. Hierom heb ik een klein simpel iets toegepast wat misschien wel grappig kan zijn, namenlijk een hidden easter egg. Ik heb het zo gemaakt dat als Roger op de artikel pagina op de "1" toets drukt, dat one van U2 afspeelt. Hij had ons namenlijk laten weten dat hij fan is van U2. Hierom leek mij dit wel grappig om toe te voegen. Drukt Roger op een andere toets dan de 1 dan stopt de muziek direct.
 </details>
 
 * **User needs begrijpen en gebruiken in je ontwerp.**  
