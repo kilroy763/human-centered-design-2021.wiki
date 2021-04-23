@@ -67,3 +67,7 @@ Ik heb de user needs van Roger erg duidelijk begrepen. Hier kwam ik na de eerste
 * **Leren hoe je moet testen en de resultaten gebruiken voor het verbeteren van je ontwerp.**    
 Ik heb in dit vak zeker geleerd hoe te te sten en wat ik met de resultaten moet doen. Ik had in het begin de fout gemaakt om Roger snel al te helpen. In de tweede test heb ik ervoor gekozen om globale vragen te stellen en niet te helpen. Zo heb ik bijvoorbeeld gevraagd "Ga naar weer en zeg mij hoe warm het is op dinsdag". Hieruit zag ik direct zijn manier van navigeren en het gebruiken van zijn screenreader samen met zijn tabel.   
 Als dit goed ging was ik hier blij mee, zo niet dan kon ik dit noteren en aanpassen. Hierom hield ik van elke test notule bij. Hierdoor wist ik precies wat er niet of wel goed ging en waar ik aanpassingen aan moest maken. Die kon ik dan meenemen voor de volgende tests.
+
+#### Reflectie op de tests
+Als ik de tests nog een keer zou doen zou ik het volgende anders doen: namenlijk meer interfaces tonen. Mijn tests nu waren vooral 1 concept waarbij ik dacht dat dat goed was, die voorleggen aan Roger en vragen of dit goed was of niet. Zo niet dan de feedback veranderen, zo wel dan ze zo houden. Dit zou ik de volgende keer anders doen omdat Roger dan een beter beeld kan vormen op andere ideeen. Dan hoef ik bijvoorbeeld niet te zeggen van "stel de achtergrond is donkerder, is dat beter?" maar dan te laten zien en hem het te laten ervaren.
+meer verschilende interfaces tonen
