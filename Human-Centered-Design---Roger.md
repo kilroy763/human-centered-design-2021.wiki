@@ -40,15 +40,21 @@ Ik vind dat alles erg goed gelopen is. Het was zorgwekkend te zien hoe het web t
 #### Reflectie op de leerdoelen.
 * Leren hoe je (design) principles in een ontwerp kan toepassen.
 Ik heb de design principles toegepast op exclusief Roger. Dit heeft erg geholpen met het komen tot verschillende inzichten. Ik heb ze als volgt gebruikt:
-> Study Situation
+
+<details>
+  <summary>Study Situation</summary>
 In het geval van Roger moesten wij goed begrijpen hoe en wat. Wat voor ziekte heeft Roger, hoeveel kan hij nog zien. Wat vindt hij fijn en hoe kunnen wij zijn huidige situatie verbeteren. Dit moet van te voren worden opgesteld zodat er een zo goed mogelijke site voor Roger gemaakt kan worden. Door dit te doen kon ik al heel snel afbakenen welke richting ik op wilde gaan.
+</details>
 
-> Ignore Conventions
+<details>
+  <summary>Ignore Conventions</summary>
 Het web heeft vaak conventies waaraan gehouden wordt voor een goede site. Bijvoorbeeld dat de navigatie bovenaan moet staan. Ik breek hier bijvoorbeeld doorheen. Ik zet namenlijk de navigatie op een eigen pagina en zet de 2 navigatie opties groot links en rechts. Dit zie je nooit op een website terug. Ik zet ook bijvoorbeeld alle content links en rechts ( in de ooghoeken van Roger). Hierdoor kan hij er nog wel iets van oppakken. Dit zie je ook nooit terug op een website maar past perfect voor Roger.
+</details>
 
-> Prioritise Identity
+<details>
+  <summary>Prioritise Identity</summary>
 De oplossing die gemaakt wordt is voor Roger. Hierom moet er aan hem voor inzichten gevraagd worden betreft design bijvoorbeeld of andere wensen die hij heeft. Zo heeft Roger tegen ons gezegd dat hij graag donkere kleuren ziet. Hierom heb ik de kleuren van de site zo donker mogelijk gemaakt en de kleuren die ik gebruik mat gemaakt. Hierdoor doen ze geen pijn aan zijn ogen. Dit is echt iets persoonlijks voor Roger wat hij wenst.
-
+</details>
 
 <details>
   <summary>Add Nonsense</summary>
