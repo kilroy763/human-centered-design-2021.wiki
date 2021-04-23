@@ -38,7 +38,7 @@ Na de test was ik best positief over mijn gemaakte prototype. Roger was er erg t
 Ik vind dat alles erg goed gelopen is. Het was zorgwekkend te zien hoe het web te beleven was voor Roger. Hierbij kwam je erachter dat alles nog niet perfect is. Ik vond het zelf erg interessant om voor Roger exclusief een ontwerp te maken. Hierdoor kon ik alle aspecten die je normaal zou uitvoeren uit het raam gooien en mij alleen richten op Roger. Ik heb geprobeerd om meerdere aspecten voor Roger uit te werken zodat hij zoveel mogelijk positieve dingen terugkrijgt. Zo heb ik een duidelijke tabel voor zijn screenreader gemaakt, een goede navigatie en een overzichtelijk artikel.  
 
 #### Reflectie op de leerdoelen.
-* Leren hoe je (design) principles in een ontwerp kan toepassen.
+* **Leren hoe je (design) principles in een ontwerp kan toepassen.**  
 Ik heb de design principles toegepast op exclusief Roger. Dit heeft erg geholpen met het komen tot verschillende inzichten. Ik heb ze als volgt gebruikt:
 
 <details>
@@ -61,9 +61,9 @@ De oplossing die gemaakt wordt is voor Roger. Hierom moet er aan hem voor inzich
 Denk buiten de box, verzien iets origineels en voeg wat raars toe. Hierdoor krijg je vaak de beste ideeen. Dit kan ook ter oplossing zijn voor Roger. Dit was erg lastig toe te passen bij Roger omdat hij een vrij serieuze man is. Hierom heb ik een klein simpel iets toegepast wat misschien wel grappig kan zijn, namenlijk...
 </details>
 
-* User needs begrijpen en gebruiken in je ontwerp.
+* **User needs begrijpen en gebruiken in je ontwerp.**  
 Ik heb de user needs van Roger erg duidelijk begrepen. Hier kwam ik na de eerste test al snel achter, zoals het gebruiken van de donkere kleuren. Na het doorlopen van de andere tests werdt het al snel duidelijk wat Roger nog meer fijn vondt. Bijvoorbeeld het gebruiken van de screenreader etc. Hier heb ik mij allemaal aan gehouden om het design zo perfect mogelijk te maken voor exclusief Roger.
 
-* Leren hoe je moet testen en de resultaten gebruiken voor het verbeteren van je ontwerp.
+* **Leren hoe je moet testen en de resultaten gebruiken voor het verbeteren van je ontwerp.**    
 Ik heb in dit vak zeker geleerd hoe te te sten en wat ik met de resultaten moet doen. Ik had in het begin de fout gemaakt om Roger snel al te helpen. In de tweede test heb ik ervoor gekozen om globale vragen te stellen en niet te helpen. Zo heb ik bijvoorbeeld gevraagd "Ga naar weer en zeg mij hoe warm het is op dinsdag". Hieruit zag ik direct zijn manier van navigeren en het gebruiken van zijn screenreader samen met zijn tabel.   
 Als dit goed ging was ik hier blij mee, zo niet dan kon ik dit noteren en aanpassen. Hierom hield ik van elke test notule bij. Hierdoor wist ik precies wat er niet of wel goed ging en waar ik aanpassingen aan moest maken. Die kon ik dan meenemen voor de volgende tests.
