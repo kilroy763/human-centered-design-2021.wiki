@@ -49,8 +49,11 @@ Het web heeft vaak conventies waaraan gehouden wordt voor een goede site. Bijvoo
 > Prioritise Identity
 De oplossing die gemaakt wordt is voor Roger. Hierom moet er aan hem voor inzichten gevraagd worden betreft design bijvoorbeeld of andere wensen die hij heeft. Zo heeft Roger tegen ons gezegd dat hij graag donkere kleuren ziet. Hierom heb ik de kleuren van de site zo donker mogelijk gemaakt en de kleuren die ik gebruik mat gemaakt. Hierdoor doen ze geen pijn aan zijn ogen. Dit is echt iets persoonlijks voor Roger wat hij wenst.
 
-> Add Nonsense
+
+<details>
+  <summary>Add Nonsense</summary>
 Denk buiten de box, verzien iets origineels en voeg wat raars toe. Hierdoor krijg je vaak de beste ideeen. Dit kan ook ter oplossing zijn voor Roger. Dit was erg lastig toe te passen bij Roger omdat hij een vrij serieuze man is. Hierom heb ik een klein simpel iets toegepast wat misschien wel grappig kan zijn, namenlijk...
+</details>
 
 * User needs begrijpen en gebruiken in je ontwerp.
 Ik heb de user needs van Roger erg duidelijk begrepen. Hier kwam ik na de eerste test al snel achter, zoals het gebruiken van de donkere kleuren. Na het doorlopen van de andere tests werdt het al snel duidelijk wat Roger nog meer fijn vondt. Bijvoorbeeld het gebruiken van de screenreader etc. Hier heb ik mij allemaal aan gehouden om het design zo perfect mogelijk te maken voor exclusief Roger.
